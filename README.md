@@ -92,6 +92,11 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/Pi-Fusion/commit/5991a056757977016d22c3d7f2636b153de1fd75"><b>Pushed to Pi-Fusion</b></a><br>
+  <sub>Dec 6, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/7dea583a22417cf4d96a39b4028e25ecc52afdc6"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
   <sub>Dec 6, 2026</sub>
 </p>
@@ -108,11 +113,6 @@
 
 <p>
   <a href="https://github.com/onprs/Emby-Auto/commit/7290fb2ba73b4db942621ad0601508dba7ae4b83"><b>Pushed to Emby-Auto</b></a><br>
-  <sub>Nov 24, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/OCS-Tiku/commit/c94ea0bbe75103e6b8a6f08526f55e7e81df77e5"><b>Pushed to OCS-Tiku</b></a><br>
   <sub>Nov 24, 2026</sub>
 </p>
 
