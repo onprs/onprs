@@ -92,13 +92,18 @@
 
 <!-- recent-activity:start -->
 <p>
-  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/aca3cea45b837ae55079112f4a3ce50e129e65a6"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
-  <sub>Dec 7, 2026</sub>
+  <a href="https://github.com/onprs/Pi-Fusion/commit/eb094587b618031b5edb33166d280f6fbfced174"><b>Pushed to Pi-Fusion</b></a><br>
+  <sub>Dec 8, 2026</sub>
 </p>
 
 <p>
-  <a href="https://github.com/onprs/Pi-Fusion/commit/5991a056757977016d22c3d7f2636b153de1fd75"><b>Pushed to Pi-Fusion</b></a><br>
-  <sub>Dec 6, 2026</sub>
+  <a href="https://github.com/onprs/Astrbot/commit/df07127d63870887ecfc6d04526364a7df1acaf8"><b>Pushed to Astrbot</b></a><br>
+  <sub>Dec 8, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/aca3cea45b837ae55079112f4a3ce50e129e65a6"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
+  <sub>Dec 7, 2026</sub>
 </p>
 
 <p>
@@ -109,11 +114,6 @@
 <p>
   <a href="https://github.com/onprs/Pi-Traffic-Optimization/commit/f7964a1724202b20ffd6b9608ac27f9c1a0c93e4"><b>Pushed to Pi-Traffic-Optimization</b></a><br>
   <sub>Nov 25, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Emby-Auto/commit/7290fb2ba73b4db942621ad0601508dba7ae4b83"><b>Pushed to Emby-Auto</b></a><br>
-  <sub>Nov 24, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
