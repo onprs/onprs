@@ -92,6 +92,11 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/issues/2#issuecomment-7621756416"><b>Commented on an issue in Pi-Antigravity-Bridge</b></a><br>
+  <sub>Dec 11, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/Pi-Fusion/commit/eb094587b618031b5edb33166d280f6fbfced174"><b>Pushed to Pi-Fusion</b></a><br>
   <sub>Dec 8, 2026</sub>
 </p>
@@ -99,11 +104,6 @@
 <p>
   <a href="https://github.com/onprs/Astrbot/commit/df07127d63870887ecfc6d04526364a7df1acaf8"><b>Pushed to Astrbot</b></a><br>
   <sub>Dec 8, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/aca3cea45b837ae55079112f4a3ce50e129e65a6"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
-  <sub>Dec 7, 2026</sub>
 </p>
 
 <p>
