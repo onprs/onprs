@@ -107,12 +107,12 @@
 </p>
 
 <p>
-  <a href="https://github.com/onprs/University-ToolBox/commit/d14fe205c700b2ddf791c69e549108b1ec411043"><b>Pushed to University-ToolBox</b></a><br>
+  <a href="https://github.com/onprs/University-ToolBox/commit/de6be397547e317c5078af29ff1fac097ee2033e"><b>Pushed to University-ToolBox</b></a><br>
   <sub>Nov 26, 2026</sub>
 </p>
 
 <p>
-  <a href="https://github.com/onprs/Pi-Traffic-Optimization/commit/f7964a1724202b20ffd6b9608ac27f9c1a0c93e4"><b>Pushed to Pi-Traffic-Optimization</b></a><br>
+  <a href="https://github.com/onprs/Pi-Traffic-Optimization"><b>Merged a pull request in Pi-Traffic-Optimization</b></a><br>
   <sub>Nov 25, 2026</sub>
 </p>
 
