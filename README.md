@@ -92,8 +92,13 @@
 
 <!-- recent-activity:start -->
 <p>
-  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/075d031da0d165e5522eeae01e2b27c12a733375"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
-  <sub>Dec 12, 2026</sub>
+  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/f17e6547fcde86f381fb2c673bfeb0ac3159ab4c"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
+  <sub>Dec 17, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/University-ToolBox/commit/11bf291c34bfafc89eedb04a75f37ee9f592f414"><b>Pushed to University-ToolBox</b></a><br>
+  <sub>Dec 17, 2026</sub>
 </p>
 
 <p>
@@ -104,11 +109,6 @@
 <p>
   <a href="https://github.com/onprs/Astrbot/commit/df07127d63870887ecfc6d04526364a7df1acaf8"><b>Pushed to Astrbot</b></a><br>
   <sub>Dec 8, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/University-ToolBox/commit/de6be397547e317c5078af29ff1fac097ee2033e"><b>Pushed to University-ToolBox</b></a><br>
-  <sub>Nov 26, 2026</sub>
 </p>
 
 <p>
