@@ -92,28 +92,28 @@
 
 <!-- recent-activity:start -->
 <p>
-  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/commit/f17e6547fcde86f381fb2c673bfeb0ac3159ab4c"><b>Pushed to Pi-Antigravity-Bridge</b></a><br>
+  <a href="https://github.com/onprs/ByebyeOCS-Lite/releases/tag/v0.1.0"><b>Published a release in ByebyeOCS-Lite</b></a><br>
+  <sub>Dec 18, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/Pi-SSH-Manager/commit/482aff2d82f6094f33f74a5d58185ea0aec981f3"><b>Pushed to Pi-SSH-Manager</b></a><br>
+  <sub>Dec 18, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/ByebyeOCS-Tiku/commit/90753ce45beb268375acdef57c56450619d923c1"><b>Pushed to ByebyeOCS-Tiku</b></a><br>
+  <sub>Dec 18, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/ByebyeOCS/commit/7a2ba0acf254b2e677f724e912b354af57de9a60"><b>Pushed to ByebyeOCS</b></a><br>
+  <sub>Dec 18, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/commit/ddf84cc9c67a70264429c97bc7c4e36038207678"><b>Pushed to ByebyeOCS-Chaoxing</b></a><br>
   <sub>Dec 17, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/University-ToolBox/commit/11bf291c34bfafc89eedb04a75f37ee9f592f414"><b>Pushed to University-ToolBox</b></a><br>
-  <sub>Dec 17, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Pi-Fusion/commit/4134f0acd0cca2d2f69f506a8311742f17dd4076"><b>Pushed to Pi-Fusion</b></a><br>
-  <sub>Dec 12, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Astrbot/commit/df07127d63870887ecfc6d04526364a7df1acaf8"><b>Pushed to Astrbot</b></a><br>
-  <sub>Dec 8, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Pi-Traffic-Optimization"><b>Merged a pull request in Pi-Traffic-Optimization</b></a><br>
-  <sub>Nov 25, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
