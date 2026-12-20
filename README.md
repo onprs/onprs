@@ -92,6 +92,16 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/Pi-Auto-Sudo/releases/tag/v0.2.0"><b>Published a release in Pi-Auto-Sudo</b></a><br>
+  <sub>Dec 20, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/releases/tag/v0.2.0"><b>Published a release in ByebyeOCS-Chaoxing</b></a><br>
+  <sub>Dec 19, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/ByebyeOCS-Lite/releases/tag/v0.1.0"><b>Published a release in ByebyeOCS-Lite</b></a><br>
   <sub>Dec 18, 2026</sub>
 </p>
@@ -102,18 +112,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/onprs/ByebyeOCS-Tiku/commit/90753ce45beb268375acdef57c56450619d923c1"><b>Pushed to ByebyeOCS-Tiku</b></a><br>
+  <a href="https://github.com/onprs/ByebyeOCS/commit/414a5313f6e54eff1171a6f5d62c68a7f6b28960"><b>Pushed to ByebyeOCS</b></a><br>
   <sub>Dec 18, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/ByebyeOCS/commit/7a2ba0acf254b2e677f724e912b354af57de9a60"><b>Pushed to ByebyeOCS</b></a><br>
-  <sub>Dec 18, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/commit/ddf84cc9c67a70264429c97bc7c4e36038207678"><b>Pushed to ByebyeOCS-Chaoxing</b></a><br>
-  <sub>Dec 17, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
