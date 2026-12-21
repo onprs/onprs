@@ -92,28 +92,28 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/stencil-hq/tern/pull/77#issuecomment-7892561080"><b>Commented on a pull request in stencil-hq/tern</b></a><br>
+  <sub>Dec 21, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/releases/tag/v0.2.1"><b>Published a release in ByebyeOCS-Chaoxing</b></a><br>
+  <sub>Dec 20, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/Pi-Auto-Sudo/releases/tag/v0.2.0"><b>Published a release in Pi-Auto-Sudo</b></a><br>
   <sub>Dec 20, 2026</sub>
 </p>
 
 <p>
-  <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/releases/tag/v0.2.0"><b>Published a release in ByebyeOCS-Chaoxing</b></a><br>
+  <a href="https://github.com/onprs/University-ToolBox/commit/1f60143d7b5c36f027b1ef351b9810459589f0d5"><b>Pushed to University-ToolBox</b></a><br>
   <sub>Dec 19, 2026</sub>
 </p>
 
 <p>
-  <a href="https://github.com/onprs/ByebyeOCS-Lite/releases/tag/v0.1.0"><b>Published a release in ByebyeOCS-Lite</b></a><br>
-  <sub>Dec 18, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Pi-SSH-Manager/commit/482aff2d82f6094f33f74a5d58185ea0aec981f3"><b>Pushed to Pi-SSH-Manager</b></a><br>
-  <sub>Dec 18, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/ByebyeOCS/commit/414a5313f6e54eff1171a6f5d62c68a7f6b28960"><b>Pushed to ByebyeOCS</b></a><br>
-  <sub>Dec 18, 2026</sub>
+  <a href="https://github.com/onprs/PocketUni/commit/6111ecd9cbba88efdd13af0b8049337e70488d66"><b>Pushed to PocketUni</b></a><br>
+  <sub>Dec 19, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
