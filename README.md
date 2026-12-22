@@ -97,6 +97,16 @@
 </p>
 
 <p>
+  <a href="https://github.com/onprs/tern/commit/e07a021bf2a63d49b5b0afee9db4c2cb0ce56ad4"><b>Pushed to tern</b></a><br>
+  <sub>Dec 21, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/University-ToolBox/commit/00b545c1d87006c04f02a9c0528b95be3dbb7588"><b>Pushed to University-ToolBox</b></a><br>
+  <sub>Dec 20, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/releases/tag/v0.2.1"><b>Published a release in ByebyeOCS-Chaoxing</b></a><br>
   <sub>Dec 20, 2026</sub>
 </p>
@@ -104,16 +114,6 @@
 <p>
   <a href="https://github.com/onprs/Pi-Auto-Sudo/releases/tag/v0.2.0"><b>Published a release in Pi-Auto-Sudo</b></a><br>
   <sub>Dec 20, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/University-ToolBox/commit/1f60143d7b5c36f027b1ef351b9810459589f0d5"><b>Pushed to University-ToolBox</b></a><br>
-  <sub>Dec 19, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/PocketUni/commit/6111ecd9cbba88efdd13af0b8049337e70488d66"><b>Pushed to PocketUni</b></a><br>
-  <sub>Dec 19, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
