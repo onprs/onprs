@@ -92,6 +92,21 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/Omp-Provider-Manager/releases/tag/v0.2.1"><b>Published a release in Omp-Provider-Manager</b></a><br>
+  <sub>Dec 23, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/Pi-Auto-Sudo/releases/tag/v0.2.1"><b>Published a release in Pi-Auto-Sudo</b></a><br>
+  <sub>Dec 23, 2026</sub>
+</p>
+
+<p>
+  <a href="https://github.com/onprs/Pi-Antigravity-Bridge/pull/8#issuecomment-7953185245"><b>Commented on a pull request in Pi-Antigravity-Bridge</b></a><br>
+  <sub>Dec 22, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/stencil-hq/tern/pull/77#issuecomment-7892561080"><b>Commented on a pull request in stencil-hq/tern</b></a><br>
   <sub>Dec 21, 2026</sub>
 </p>
@@ -99,21 +114,6 @@
 <p>
   <a href="https://github.com/onprs/tern/commit/e07a021bf2a63d49b5b0afee9db4c2cb0ce56ad4"><b>Pushed to tern</b></a><br>
   <sub>Dec 21, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/University-ToolBox/commit/00b545c1d87006c04f02a9c0528b95be3dbb7588"><b>Pushed to University-ToolBox</b></a><br>
-  <sub>Dec 20, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/ByebyeOCS-Chaoxing/releases/tag/v0.2.1"><b>Published a release in ByebyeOCS-Chaoxing</b></a><br>
-  <sub>Dec 20, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Pi-Auto-Sudo/releases/tag/v0.2.0"><b>Published a release in Pi-Auto-Sudo</b></a><br>
-  <sub>Dec 20, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
