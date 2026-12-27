@@ -92,6 +92,11 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/OpenCode-Free/releases/tag/v0.1.1"><b>Published a release in OpenCode-Free</b></a><br>
+  <sub>Dec 26, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/Omp-Provider-Manager/releases/tag/v0.2.1"><b>Published a release in Omp-Provider-Manager</b></a><br>
   <sub>Dec 23, 2026</sub>
 </p>
@@ -108,11 +113,6 @@
 
 <p>
   <a href="https://github.com/stencil-hq/tern/pull/77#issuecomment-7892561080"><b>Commented on a pull request in stencil-hq/tern</b></a><br>
-  <sub>Dec 21, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/tern/commit/e07a021bf2a63d49b5b0afee9db4c2cb0ce56ad4"><b>Pushed to tern</b></a><br>
   <sub>Dec 21, 2026</sub>
 </p>
 
