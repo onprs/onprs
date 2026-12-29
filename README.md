@@ -92,6 +92,11 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/WorkBuddy-Free/commit/8b10cc8fd70fe73dc74723dddd10c3a3535aa7f3"><b>Pushed to WorkBuddy-Free</b></a><br>
+  <sub>Dec 29, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/OpenCode-Free/releases/tag/v0.1.1"><b>Published a release in OpenCode-Free</b></a><br>
   <sub>Dec 26, 2026</sub>
 </p>
@@ -109,11 +114,6 @@
 <p>
   <a href="https://github.com/onprs/Pi-Antigravity-Bridge/pull/8#issuecomment-7953185245"><b>Commented on a pull request in Pi-Antigravity-Bridge</b></a><br>
   <sub>Dec 22, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/stencil-hq/tern/pull/77#issuecomment-7892561080"><b>Commented on a pull request in stencil-hq/tern</b></a><br>
-  <sub>Dec 21, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
