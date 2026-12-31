@@ -92,6 +92,11 @@
 
 <!-- recent-activity:start -->
 <p>
+  <a href="https://github.com/onprs/LLM-Continuity-Gateway/commit/9cb8f40027a6a0e76da073f994cc2128b3713823"><b>Pushed to LLM-Continuity-Gateway</b></a><br>
+  <sub>Dec 30, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/ocs-desktop/releases/tag/v3.15.1"><b>Published a release in ocs-desktop</b></a><br>
   <sub>Dec 30, 2026</sub>
 </p>
@@ -108,11 +113,6 @@
 
 <p>
   <a href="https://github.com/onprs/Omp-Provider-Manager/releases/tag/v0.2.1"><b>Published a release in Omp-Provider-Manager</b></a><br>
-  <sub>Dec 23, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Pi-Auto-Sudo/releases/tag/v0.2.1"><b>Published a release in Pi-Auto-Sudo</b></a><br>
   <sub>Dec 23, 2026</sub>
 </p>
 
