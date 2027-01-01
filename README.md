@@ -97,6 +97,11 @@
 </p>
 
 <p>
+  <a href="https://github.com/onprs/OCS-Tiku/commit/5e8e9f3df29f9befc06a15b37289c244474aedd5"><b>Pushed to OCS-Tiku</b></a><br>
+  <sub>Dec 30, 2026</sub>
+</p>
+
+<p>
   <a href="https://github.com/onprs/ocs-desktop/releases/tag/v3.15.1"><b>Published a release in ocs-desktop</b></a><br>
   <sub>Dec 30, 2026</sub>
 </p>
@@ -109,11 +114,6 @@
 <p>
   <a href="https://github.com/onprs/OpenCode-Free/releases/tag/v0.1.1"><b>Published a release in OpenCode-Free</b></a><br>
   <sub>Dec 26, 2026</sub>
-</p>
-
-<p>
-  <a href="https://github.com/onprs/Omp-Provider-Manager/releases/tag/v0.2.1"><b>Published a release in Omp-Provider-Manager</b></a><br>
-  <sub>Dec 23, 2026</sub>
 </p>
 
 <p><a href="https://github.com/onprs?tab=overview">View all activity</a></p>
