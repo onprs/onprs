@@ -92,12 +92,12 @@
 
 <!-- recent-activity:start -->
 <p>
-  <a href="https://github.com/onprs/LLM-Continuity-Gateway/commit/9cb8f40027a6a0e76da073f994cc2128b3713823"><b>Pushed to LLM-Continuity-Gateway</b></a><br>
-  <sub>Dec 30, 2026</sub>
+  <a href="https://github.com/onprs/OCS-Tiku/commit/8f2f753f5d972c9d786d3254ff1c0263de66a36c"><b>Pushed to OCS-Tiku</b></a><br>
+  <sub>Jan 1, 2027</sub>
 </p>
 
 <p>
-  <a href="https://github.com/onprs/OCS-Tiku/commit/5e8e9f3df29f9befc06a15b37289c244474aedd5"><b>Pushed to OCS-Tiku</b></a><br>
+  <a href="https://github.com/onprs/LLM-Continuity-Gateway/commit/9cb8f40027a6a0e76da073f994cc2128b3713823"><b>Pushed to LLM-Continuity-Gateway</b></a><br>
   <sub>Dec 30, 2026</sub>
 </p>
 
